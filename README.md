@@ -16,6 +16,8 @@
   <a href="https://github.com/alexandrecostamkt/bora-correr-app/releases/latest/download/BoraCorrer.exe"><img src="https://img.shields.io/badge/baixar-BoraCorrer.exe-AAF76E" alt="Baixar"></a>
 </p>
 
+https://github.com/user-attachments/assets/a559f973-1847-441c-a747-0e667d8d22aa
+
 <p align="center">
   <img src="docs/tela-principal.png" width="860" alt="Tela principal do Bora Correr com o perfil iRacing aberto">
 </p>
