@@ -6,7 +6,8 @@
 
 <p align="center">
   <b>Um clique e você está no grid.</b><br>
-  Abre todos os programas da sua corrida de uma vez, na ordem certa, no Windows.
+  Abre todos os programas da sua corrida de uma vez, na ordem certa, no Windows.<br>
+  Feito para pilotos de automobilismo virtual, e útil para qualquer rotina que começa abrindo vários programas.
 </p>
 
 <p align="center">
@@ -30,6 +31,17 @@ E toda corrida começava do mesmo jeito: abrir um programa, depois outro, depois
 Parece detalhe, mas atrapalha a pilotagem. Você entra no carro preocupado, com a cabeça fora da pista, e perde o foco justamente quando ele mais importa. Conversando com outros pilotos da Brava e de outras equipes, vi que todo mundo passava pela mesma coisa.
 
 O **Bora Correr** nasceu daí: de uma dor real de piloto, resolvida por um piloto. Você monta a sua lista uma vez e, na hora de correr, é um clique só. Tudo abre sozinho, na ordem certa, e você só se preocupa com a pista.
+
+## Não é só para corrida
+
+O Bora Correr foi pensado para pilotos de automobilismo virtual, mas a ideia vale para qualquer rotina que começa abrindo os mesmos programas. Cada perfil é uma lista livre: você coloca nele qualquer programa, atalho ou link do seu PC.
+
+- **Streamers:** OBS, chat, alertas, Spotify e o jogo, tudo no ar antes de clicar em "Iniciar transmissão".
+- **Influencers e criadores de conteúdo:** editor de vídeo, Canva, WhatsApp Web, Instagram e a pasta de gravações, num perfil de "Gravar" e noutro de "Editar".
+- **Gamers em geral:** Steam, Discord, o app do headset e o launcher do jogo.
+- **Trabalho e estudo:** e-mail, agenda, planilhas e o sistema da empresa, abertos assim que o PC liga.
+
+Crie um perfil para cada momento e troque com um clique, ou deixe um deles abrindo sozinho com o Windows.
 
 ## O que você ganha
 
@@ -103,6 +115,10 @@ Não precisa instalar mais nada: o `.exe` já vem com tudo, inclusive o .NET.
 | **Liga / Campeonato** | Discord → Crew Chief → overlay → OBS → simulador | Deixe uns segundos de espera antes do OBS, para os overlays já estarem abertos. |
 | **Treino** | Garage 61 → simulador | Leve e rápido, só o necessário para treinar e comparar voltas. |
 | **Stream** | OBS → app de chat → overlays → simulador | Crie um atalho na Área de Trabalho só para ele. |
+| **Live (streamer)** | OBS → chat da live → alertas → Spotify → jogo | Espere uns segundos depois do OBS, para as cenas carregarem antes do jogo. |
+| **Gravar conteúdo** | câmera/microfone → OBS → pasta de gravações → WhatsApp Web | Bom para influencers: tudo pronto para gravar em um clique. |
+| **Editar** | editor de vídeo → Canva → navegador com o Instagram | Um perfil separado para a hora de editar e postar. |
+| **Trabalho** | e-mail → agenda → planilhas → sistema da empresa | Marque para abrir com o Windows e comece o dia com tudo aberto. |
 
 ## Perguntas frequentes
 
