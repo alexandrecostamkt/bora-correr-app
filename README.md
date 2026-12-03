@@ -87,6 +87,9 @@ Em **Personalizar cores e logo** você coloca a logo da equipe, troca o nome que
   <img src="docs/modo-claro.png" width="49%" alt="Bora Correr no modo claro">
 </p>
 
+### 💬 Feedback direto do app
+No botão **💬 Enviar feedback** você escreve o que achou, uma ideia ou um problema e clica em **Enviar Feedback**. A mensagem chega direto no email do desenvolvedor, sem precisar abrir o seu programa de email. Se quiser resposta, deixe o seu email ou WhatsApp no campo opcional.
+
 ### ⬆️ Atualização automática
 Quando sai uma versão nova, o Bora Correr avisa ao abrir e pergunta se você quer atualizar. Com um clique ele baixa, confere se o arquivo veio inteiro, troca e reabre já atualizado. Ele nunca atualiza sem perguntar e nunca durante a abertura dos programas. Em **⚙ Configurações** você vê a versão instalada e pode procurar atualizações a qualquer hora.
 
@@ -126,10 +129,10 @@ Não precisa instalar mais nada: o `.exe` já vem com tudo, inclusive o .NET.
 Não. O app começa vazio e só abre o que você escolher.
 
 **Funciona sem internet?**
-Sim. A internet só é usada para ver se tem versão nova.
+Sim. A internet só é usada para ver se tem versão nova e para enviar feedback.
 
 **Ele coleta algum dado meu?**
-Não. Nada sai do seu PC. A única conexão é a consulta às versões aqui no GitHub.
+Não. O app só se conecta para consultar as versões aqui no GitHub e, quando você clica em **Enviar Feedback**, para mandar a mensagem que você escreveu, junto com a versão do app e a do Windows. O envio passa pelo serviço [FormSubmit](https://formsubmit.co), que entrega no email do desenvolvedor. Nada mais sai do seu PC.
 
 **Onde ficam as minhas configurações?**
 Em `%APPDATA%\BoraCorrer`, fora do `.exe`. Por isso os seus perfis, cores e logo continuam iguais depois de atualizar.
@@ -150,12 +153,13 @@ Desmarque **Iniciar com o Windows**, apague o `BoraCorrer.exe`, os atalhos que c
 
 ## Contato
 
-Desenvolvido por **Alexandre Costa** ([@alexandrecostamkt](https://wa.me/5581988829809?text=Ol%C3%A1%20tudo%20bem%3F%20Quero%20saber%20mais%20sobre%20o%20Bora%20Correr.)). Clique para falar comigo no WhatsApp: dúvidas, sugestões e problemas são bem-vindos. O mesmo link fica no pé da tela do app.
+Desenvolvido por **Alexandre Costa** ([@alexandrecostamkt](https://wa.me/5581988829809?text=Ol%C3%A1%20tudo%20bem%3F%20Quero%20saber%20mais%20sobre%20o%20Bora%20Correr.)). Clique para falar comigo no WhatsApp: dúvidas, sugestões e problemas são bem-vindos. O mesmo link fica no pé da tela do app, junto com o botão **💬 Enviar feedback**, que manda a sua mensagem direto para o meu email.
 
 ## Novidades
 
 | Versão | O que mudou |
 |---|---|
+| **1.4.0** | Botão **Enviar feedback**: escreva uma sugestão ou problema e envie direto para o email do desenvolvedor. |
 | **1.3.0** | Novas cores padrão, da marca Alexandre Costa (verde-petróleo e verde-limão), e ícone novo. Quem nunca tinha mudado as cores passa para as novas automaticamente. |
 | **1.2.2** | As atualizações agora vêm do repositório `bora-correr-app`. |
 | **1.2.1** | O contato pelo WhatsApp já abre com uma mensagem pronta. |
