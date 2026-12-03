@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alexandrecostamkt/bora-correr-app/releases/latest"><img src="https://img.shields.io/github/v/release/alexandrecostamkt/bora-correr-app?label=vers%C3%A3o&color=E10600" alt="Versão"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0E1014" alt="Windows 10 e 11">
-  <a href="https://github.com/alexandrecostamkt/bora-correr-app/releases/latest/download/BoraCorrer.exe"><img src="https://img.shields.io/badge/baixar-BoraCorrer.exe-E10600" alt="Baixar"></a>
+  <a href="https://github.com/alexandrecostamkt/bora-correr-app/releases/latest"><img src="https://img.shields.io/github/v/release/alexandrecostamkt/bora-correr-app?label=vers%C3%A3o&color=00272C" alt="Versão"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-00272C" alt="Windows 10 e 11">
+  <a href="https://github.com/alexandrecostamkt/bora-correr-app/releases/latest/download/BoraCorrer.exe"><img src="https://img.shields.io/badge/baixar-BoraCorrer.exe-AAF76E" alt="Baixar"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 ## Nasceu de uma dor de piloto
 
-Eu sou o Alexandre, piloto da **Brava SimRacing** no automobilismo virtual. Corro de GT3 no iRacing, em campeonatos como a F1BC e a FRS, e conheço bem a rotina de quem leva o sim racing a sério: briefing marcado, qualificação na hora certa e a equipe esperando no Discord.
+Eu sou o Alexandre Costa, piloto da **Brava SimRacing** no automobilismo virtual. Corro de GT3 no iRacing, em campeonatos como a F1BC e a FRS, e conheço bem a rotina de quem leva o sim racing a sério: briefing marcado, qualificação na hora certa e a equipe esperando no Discord.
 
 E toda corrida começava do mesmo jeito: abrir um programa, depois outro, depois mais outro. iRacing, Garage 61, Crew Chief, SimHub, Discord, overlays, o app do volante. Com a largada chegando, sempre faltava alguma coisa. Teve corrida em que eu só percebi na volta de apresentação que o spotter não estava falando. Em outra, a telemetria não gravou, e eu fiquei sem os dados para comparar depois. Em outra, o rádio da equipe ficou mudo na hora em que eu mais precisava.
 
@@ -150,12 +150,13 @@ Desmarque **Iniciar com o Windows**, apague o `BoraCorrer.exe`, os atalhos que c
 
 ## Contato
 
-Desenvolvido por **[@alexandrecostamkt](https://wa.me/5581988829809?text=Ol%C3%A1%20tudo%20bem%3F%20Quero%20saber%20mais%20sobre%20o%20Bora%20Correr.)**. Clique para falar comigo no WhatsApp: dúvidas, sugestões e problemas são bem-vindos. O mesmo link fica no pé da tela do app.
+Desenvolvido por **Alexandre Costa** ([@alexandrecostamkt](https://wa.me/5581988829809?text=Ol%C3%A1%20tudo%20bem%3F%20Quero%20saber%20mais%20sobre%20o%20Bora%20Correr.)). Clique para falar comigo no WhatsApp: dúvidas, sugestões e problemas são bem-vindos. O mesmo link fica no pé da tela do app.
 
 ## Novidades
 
 | Versão | O que mudou |
 |---|---|
+| **1.3.0** | Novas cores padrão, da marca Alexandre Costa (verde-petróleo e verde-limão), e ícone novo. Quem nunca tinha mudado as cores passa para as novas automaticamente. |
 | **1.2.2** | As atualizações agora vêm do repositório `bora-correr-app`. |
 | **1.2.1** | O contato pelo WhatsApp já abre com uma mensagem pronta. |
 | **1.2.0** | Crédito do desenvolvedor com link para o WhatsApp, modo escuro e claro, letras brancas em qualquer fundo escuro e dicas no tema do app. |
