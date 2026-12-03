@@ -21,11 +21,15 @@
 
 ---
 
-## O problema que ele resolve
+## Nasceu de uma dor de piloto
 
-Antes de toda corrida o ritual é o mesmo: abrir o iRacing, o Garage 61, o Crew Chief, o SimHub, o Discord da equipe, o overlay, o app do volante… São cinco, seis programas, um de cada vez. Quando falta algum, você só percebe na volta de apresentação: o spotter não fala, a telemetria não gravou, o rádio da equipe ficou mudo.
+Eu sou o Alexandre, piloto da **Brava SimRacing** no automobilismo virtual. Corro de GT3 no iRacing, em campeonatos como a F1BC e a FRS, e conheço bem a rotina de quem leva o sim racing a sério: briefing marcado, qualificação na hora certa e a equipe esperando no Discord.
 
-O Bora Correr guarda essa lista para você. Na hora de correr é um clique só, e tudo abre sozinho, na ordem que você definiu.
+E toda corrida começava do mesmo jeito: abrir um programa, depois outro, depois mais outro. iRacing, Garage 61, Crew Chief, SimHub, Discord, overlays, o app do volante. Com a largada chegando, sempre faltava alguma coisa. Teve corrida em que eu só percebi na volta de apresentação que o spotter não estava falando. Em outra, a telemetria não gravou, e eu fiquei sem os dados para comparar depois. Em outra, o rádio da equipe ficou mudo na hora em que eu mais precisava.
+
+Parece detalhe, mas atrapalha a pilotagem. Você entra no carro preocupado, com a cabeça fora da pista, e perde o foco justamente quando ele mais importa. Conversando com outros pilotos da Brava e de outras equipes, vi que todo mundo passava pela mesma coisa.
+
+O **Bora Correr** nasceu daí: de uma dor real de piloto, resolvida por um piloto. Você monta a sua lista uma vez e, na hora de correr, é um clique só. Tudo abre sozinho, na ordem certa, e você só se preocupa com a pista.
 
 ## O que você ganha
 
